@@ -15,6 +15,9 @@ match).
 | MorphoBlueAdapter | [`0xfd6ea91019c7c8e36694d018FBD78cD00af9b371`](https://robinhoodchain.blockscout.com/address/0xfd6ea91019c7c8e36694d018FBD78cD00af9b371) | [`src/adapters/MorphoBlueAdapter.sol`](src/adapters/MorphoBlueAdapter.sol) | Supplies to Morpho Blue markets |
 | NetronaRegistry | [`0x2FE0bEE0A2e32350a04FecB61Ba5FedAd625d633`](https://robinhoodchain.blockscout.com/address/0x2FE0bEE0A2e32350a04FecB61Ba5FedAd625d633) | [`src/NetronaRegistry.sol`](src/NetronaRegistry.sol) | Published plans and adapter listings |
 | NetronaAutomation | [`0x16b3CeD62C79CFb1AB8C231e8A246f15028944AE`](https://robinhoodchain.blockscout.com/address/0x16b3CeD62C79CFb1AB8C231e8A246f15028944AE) | [`src/NetronaAutomation.sol`](src/NetronaAutomation.sol) | Scheduled runs of a plan |
+| NetronaLock | [`0x7c9E3492dfED336261285EA6463a760E445BF94c`](https://robinhoodchain.blockscout.com/address/0x7c9E3492dfED336261285EA6463a760E445BF94c) | [`src/ntr/NetronaLock.sol`](src/ntr/NetronaLock.sol) | Holds NTR locked for a coin and returns it 7 days after the unlock request |
+| NetronaWorkflowPay | [`0x5ce0619D832a62c56C5dFd05f88c2eaE7C73b786`](https://robinhoodchain.blockscout.com/address/0x5ce0619D832a62c56C5dFd05f88c2eaE7C73b786) | [`src/ntr/NetronaWorkflowPay.sol`](src/ntr/NetronaWorkflowPay.sol) | Tips and sales of published workflows, paid in NTR straight to the author |
+| NetronaFeeBurner | [`0x1cf6c6A852015aDbB49Bfa9896600BC19497eE20`](https://robinhoodchain.blockscout.com/address/0x1cf6c6A852015aDbB49Bfa9896600BC19497eE20) | [`src/ntr/NetronaFeeBurner.sol`](src/ntr/NetronaFeeBurner.sol) | Buys NTR through the router with the tokens it holds and burns it |
 
 The same addresses are in [`deployed/4663.json`](deployed/4663.json).
 
@@ -26,6 +29,7 @@ The same addresses are in [`deployed/4663.json`](deployed/4663.json).
 | Router fee ceiling | 50 bps, a compile-time constant | `MAX_FEE_BPS` in `src/NetronaRouter.sol` |
 | Steps per plan | at most 8 | `MAX_STEPS` in `src/NetronaRouter.sol` |
 | Automation interval | at least 60 seconds | `MIN_INTERVAL` in `src/NetronaAutomation.sol` |
+| NTR unlock notice | 7 days | `NOTICE` in `src/ntr/NetronaLock.sol` |
 
 ## How a plan runs
 
